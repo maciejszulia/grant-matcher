@@ -1,0 +1,10 @@
+{
+  "name": "Przykładowa firma",
+  "industry": "agroturystyka",
+  "legal_form": "jdg",
+  "voivodeship": "warmińsko-mazurskie",
+  "investments": ["domki letniskowe", "pompa ciepła"],
+  "keywords": ["turystyka", "OZE"],
+  "limit": 10,
+  "rerank": false
+}

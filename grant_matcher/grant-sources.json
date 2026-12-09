@@ -1,0 +1,36 @@
+{
+  "sources": [
+    {
+      "name": "NFOŚiGW",
+      "url": "https://www.gov.pl/web/nfosigw/aktualnosci",
+      "link_pattern": "^https://www\\.gov\\.pl/web/nfosigw/[a-z0-9-]+$",
+      "container": "title"
+    },
+    {
+      "name": "ARiMR",
+      "url": "https://www.gov.pl/web/arimr",
+      "link_pattern": "^https://www\\.gov\\.pl/web/arimr/[a-z0-9-]+$",
+      "container": "title"
+    },
+    {
+      "name": "WFOŚiGW Olsztyn — aktualności",
+      "url": "https://wfosigw.olsztyn.pl/aktualnosci/",
+      "link_pattern": "^https://wfosigw\\.olsztyn\\.pl/\\d{4}/\\d{2}/\\d{2}/[a-z0-9-]+/?$"
+    },
+    {
+      "name": "WFOŚiGW Olsztyn — konkursy",
+      "url": "https://wfosigw.olsztyn.pl/poradnik-beneficjenta/konkursy-srodki/",
+      "link_pattern": "^https://wfosigw\\.olsztyn\\.pl/poradnik-beneficjenta/konkursy-srodki/[a-z0-9-]+/?$"
+    },
+    {
+      "name": "FEWiM 2021–2027",
+      "url": "https://funduszeeuropejskie.warmia.mazury.pl/nabory",
+      "link_pattern": "^https://funduszeeuropejskie\\.warmia\\.mazury\\.pl/nabory/\\d+$"
+    },
+    {
+      "name": "Fundusze Europejskie — harmonogramy",
+      "url": "https://www.funduszeeuropejskie.gov.pl/nabory/",
+      "link_pattern": "^https://funduszeeuropejskie\\.gov\\.pl/.*harmonogram.*(warmii-i-mazur|infrastrukture-klimat|nowoczesnej-gospodarki)"
+    }
+  ]
+}
